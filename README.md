@@ -2,7 +2,9 @@
 
 React / Vite + FastAPI + Jedox 的供应链计划系统，覆盖销量预测、物料需求、库存补货、仓间调拨和供应商采购计划。
 
-本仓库发布 BWCJ 当前应用代码、合成数据测试及启动配置。客户 Excel、业务数据库内容、用户账号、实际库存、历史版本、登录密钥和本机运行缓存不在仓库中。克隆代码不会连接原部署环境，也不会自动获得原部署数据。
+本仓库发布 BWCJ 当前应用代码、完整模拟业务数据、原始 Excel、账号及分享配置、历史计划版本和操作文档。Jedox 服务器地址与密码由分享者私下提供。
+
+**完整数据部署请先阅读 [分享与恢复说明](sharing/README.md)。** Jedox 原生数据库备份（约 274 MB）在 [Releases](https://github.com/markwangpopow/BWCJ/releases/tag/data-20261202)，须单独下载；其余交付数据位于 `sharing/`。下方初始化步骤用于从空白工作簿建立新环境，恢复现有快照时不要先执行 bootstrap。
 
 ## 功能
 
@@ -39,7 +41,7 @@ Copy-Item replen-svc/.env.bwcj.example replen-svc/.env.bwcj
 | `BWCJ_PG_DSN` | 自己的 PostgreSQL 连接串；为空时使用本地 SQLite 控制库 |
 | `BWCJ_SOURCE` | 有权使用的初始化 Excel 的绝对路径，包含 D1–D5 工作表 |
 
-不要将真实 `.env.bwcj` 提交到 GitHub。PostgreSQL 模式须先在自己的数据库中创建 `bwcj` schema，并授予应用账号该 schema 的建表、读写权限；应用自动建立控制表。
+实际运行的 `.env.bwcj` 保持本地，不提交到 GitHub；本次经授权公开的配置位于 `sharing/config/environment.shared.env`，其中 Jedox 地址与密码留空。PostgreSQL 模式须先在自己的数据库中创建 `bwcj` schema，并授予应用账号该 schema 的建表、读写权限；应用自动建立控制表。
 
 首次部署到自己的空环境，初始化 Jedox BWCJ 维度与 Cube：
 
@@ -85,6 +87,8 @@ src/bwcj/                 前端业务页面
 replen-svc/app/bwcj/      API、计划算法、存储与导入导出
 replen-svc/tests/         合成数据回归测试
 replen-svc/.env.bwcj.example  空配置模板
+sharing/                 原始 Excel、控制库快照、分享配置与恢复工具
+docs/                    项目操作手册、实施说明和历史验收记录
 ```
 
 ## 持久化与缓存

@@ -1,0 +1,61 @@
+{
+  "pages": [
+    {
+      "nav": "需求预测",
+      "overflow": false,
+      "minFont": 14
+    },
+    {
+      "nav": "主数据管理",
+      "overflow": false,
+      "minFont": 14
+    },
+    {
+      "nav": "数据校验",
+      "overflow": false,
+      "minFont": 14
+    },
+    {
+      "nav": "物料需求",
+      "overflow": false,
+      "minFont": 14
+    },
+    {
+      "nav": "库存补货",
+      "overflow": false,
+      "minFont": 14
+    },
+    {
+      "nav": "仓间调拨",
+      "overflow": false,
+      "minFont": 14
+    },
+    {
+      "nav": "采购计划",
+      "overflow": false,
+      "minFont": 14
+    },
+    {
+      "nav": "版本管理",
+      "overflow": false,
+      "minFont": 14
+    },
+    {
+      "nav": "操作日志",
+      "overflow": false,
+      "minFont": 14
+    },
+    {
+      "nav": "用户管理",
+      "overflow": false,
+      "minFont": 14
+    }
+  ],
+  "errors": [],
+  "storeRows": 100,
+  "screenshots": [
+    "C:\\Users\\11278\\.codex\\visualizations\\2026\\11\\03\\01a1a018-eecb-77f0-8b9b-fb85f64ca407\\qa-需求预测.png",
+    "C:\\Users\\11278\\.codex\\visualizations\\2026\\11\\03\\01a1a018-eecb-77f0-8b9b-fb85f64ca407\\qa-主数据管理.png",
+    "C:\\Users\\11278\\.codex\\visualizations\\2026\\11\\03\\01a1a018-eecb-77f0-8b9b-fb85f64ca407\\qa-数据校验.png"
+  ]
+}

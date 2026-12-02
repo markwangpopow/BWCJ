@@ -1,0 +1,13 @@
+{
+  "version": "BWCJ_20261104_001",
+  "revision": 4,
+  "job_id": "99c469a433ad08782ee3c0c6b26cbc95",
+  "calculation_key": "BWCJ_20261104_001_R00004_99c469a4",
+  "checked_store_day_product_rows": 629832,
+  "checked_jedox_stores": 7498,
+  "jedox_first_day_stock": 1241669.0,
+  "daily_parent_stock": 1241669,
+  "sales_total": 23988730,
+  "stock_total": 26466334,
+  "passed": true
+}

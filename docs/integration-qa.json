@@ -1,0 +1,14 @@
+{
+  "passed": [
+    "complete supply chain",
+    "Jedox material rule readback",
+    "zero override",
+    "revision conflict",
+    "selective undo preserves later independent edit",
+    "purchase edit recalculates inventory",
+    "five time grains",
+    "frozen version immutable"
+  ],
+  "qa_version": "BWCJ_20261104_008",
+  "main_version": "BWCJ_20261104_001"
+}

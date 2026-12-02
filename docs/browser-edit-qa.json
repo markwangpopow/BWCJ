@@ -1,0 +1,11 @@
+{
+  "version": "BWCJ_20261104_009",
+  "passed": [
+    "create version",
+    "edit weekly parameter",
+    "save reason",
+    "audit entry",
+    "undo via UI"
+  ],
+  "errors": []
+}

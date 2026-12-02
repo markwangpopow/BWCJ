@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "snapshot_at": "2026-12-02T02:51:14.354499+00:00",
+  "jedox_version": "22.2.19",
+  "database": "BWCJ",
+  "control_schema": "bwcj",
+  "tables": {
+    "business_heads": 0,
+    "business_history": 0,
+    "commands": 90,
+    "document_journal": 0,
+    "job_progress": 7,
+    "jobs": 16,
+    "planning_batches": 0,
+    "report_defaults": 1,
+    "report_views": 1,
+    "revisions": 34,
+    "store_imports": 3,
+    "users": 1,
+    "versions": 13
+  },
+  "jedox_system_database_included": false,
+  "private_configuration": [
+    "BWCJ_JEDOX_URL",
+    "BWCJ_JEDOX_PASSWORD"
+  ],
+  "files": [
+    {
+      "path": "sharing/source/Raw Data_819单从.xlsx",
+      "bytes": 241105,
+      "sha256": "7ce30acb8b4a290cce4032063d60e23673cbfb3a93cd7138659c3bb4c4df347e"
+    },
+    {
+      "path": "sharing/backups/bwcj-control.json.gz",
+      "bytes": 187732,
+      "sha256": "b9d2a2ce0044abb7b0e2ed991624de54a09ca58d18301a3bf79f79a5e8ad654b"
+    },
+    {
+      "path": "sharing/backups/BWCJ-jedox.zip",
+      "bytes": 273597971,
+      "sha256": "c9e550b22adf0a1fed67747c2955da8919732250111cbcb622fa3484581bc097",
+      "download_url": "https://github.com/markwangpopow/BWCJ/releases/download/data-20261202/BWCJ-jedox.zip"
+    }
+  ]
+}

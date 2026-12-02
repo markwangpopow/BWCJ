@@ -20,3 +20,7 @@ dist/
 *.key
 .vscode/
 .idea/
+
+# Explicitly authorized source workbook; native large backup lives in Releases.
+!sharing/source/*.xlsx
+sharing/backups/BWCJ-jedox.zip
